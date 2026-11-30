@@ -25,40 +25,40 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Database storage failed.' }, { status: 500 })
     }
 
-    // Optional: Auto-forward to owner's email via Web3Forms or custom webhook if configured
-    const emailWebhook = process.env.NOTIFICATION_EMAIL_WEBHOOK || process.env.WEB3FORMS_ACCESS_KEY
-    if (emailWebhook) {
-      try {
-        if (process.env.WEB3FORMS_ACCESS_KEY) {
-          await fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              access_key: process.env.WEB3FORMS_ACCESS_KEY,
-              to: 'kiranhadassah2@gmail.com',
-              from_name: validated.name,
-              subject: `[Portfolio Inquiry] ${validated.subject}`,
-              email: validated.email,
-              message: validated.message
-            })
+    // Auto-forward to owner's email via Web3Forms (with fallback key) or custom webhook
+    const web3Key = process.env.WEB3FORMS_ACCESS_KEY || 'cd609a4b-94cd-47af-a06a-3de145d79506'
+    const customWebhook = process.env.NOTIFICATION_EMAIL_WEBHOOK
+
+    try {
+      if (web3Key) {
+        await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            access_key: web3Key,
+            to: 'kiranhadassah2@gmail.com',
+            from_name: validated.name,
+            subject: `[Portfolio Inquiry] ${validated.subject}`,
+            email: validated.email,
+            message: validated.message
           })
-        } else if (process.env.NOTIFICATION_EMAIL_WEBHOOK) {
-          await fetch(process.env.NOTIFICATION_EMAIL_WEBHOOK, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              recipient: 'kiranhadassah2@gmail.com',
-              sender_name: validated.name,
-              sender_email: validated.email,
-              subject: validated.subject,
-              message: validated.message,
-              timestamp: new Date().toISOString()
-            })
+        })
+      } else if (customWebhook) {
+        await fetch(customWebhook, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            recipient: 'kiranhadassah2@gmail.com',
+            sender_name: validated.name,
+            sender_email: validated.email,
+            subject: validated.subject,
+            message: validated.message,
+            timestamp: new Date().toISOString()
           })
-        }
-      } catch (err) {
-        console.warn('Background email dispatch failed:', err)
+        })
       }
+    } catch (err) {
+      console.warn('Background email dispatch failed:', err)
     }
 
     return NextResponse.json({ success: true, message: 'Message sent and recorded successfully.' })
