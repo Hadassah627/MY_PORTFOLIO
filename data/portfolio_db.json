@@ -1,0 +1,713 @@
+{
+  "profile": {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "full_name": "Pulimi Hadassah Kiran",
+    "professional_title": " AI & Machine Learning | Full-Stack Developer ",
+    "short_bio": "Building intelligent solutions through code, creativity, and innovation.",
+    "long_bio": "I am a passionate Computer Science and Engineering student at Rajiv Gandhi University of Knowledge Technologies (RGUKT), RK Valley, graduating in 2027. A GATE 2026 qualified candidate in Computer Science and Information Technology (CS), dedicated to engineering robust web platforms, developing intelligent ML systems, and building clean software architectures.",
+    "email": "kiranhadassah2@gmail.com",
+    "location": "Andhra Pradesh, India",
+    "profile_image_url": "/images/profile.jpg",
+    "resume_url": "/resume.pdf",
+    "resume_visible": true,
+    "created_at": "2026-11-30T06:06:47.182Z",
+    "updated_at": "2026-11-30T08:23:47.663Z"
+  },
+  "hero": {
+    "id": "00000000-0000-0000-0000-000000000002",
+    "badge_text": "Available for Engineering Roles & Internships",
+    "headline_greeting": "Hello, I am",
+    "headline_name": "Pulimi Hadassah Kiran",
+    "animated_intro": "Building intelligent solutions through code, creativity and innovation.",
+    "short_description": "I'm a Computer Science and Engineering student at RGUKT RK Valley, passionate about Software Development, Artificial Intelligence, and Machine Learning. I enjoy building practical applications, solving complex problems, and transforming innovative ideas into meaningful digital solutions.",
+    "primary_btn_text": "Explore Projects",
+    "primary_btn_link": "#projects",
+    "secondary_btn_text": "Download Resume",
+    "secondary_btn_link": "#contact",
+    "profile_image_url": "/images/profile.jpg",
+    "created_at": "2026-11-30T06:06:47.183Z",
+    "updated_at": "2026-11-30T06:20:47.249Z"
+  },
+  "about": {
+    "id": "00000000-0000-0000-0000-000000000003",
+    "heading": "Engineering with Purpose",
+    "subheading": "Creative problem solving backed by strong architectural fundamentals",
+    "profile_image_url": "/images/profile.jpg",
+    "professional_intro": "Aspiring Software Developer passionate about turning complex problems into intuitive, scalable software products. Experienced in both high-level web engineering and deep mathematical data analysis.",
+    "academic_background": "Currently pursuing B.Tech in Computer Science and Engineering at Rajiv Gandhi University of Knowledge Technologies (RGUKT), RK Valley (2023 - 2027).",
+    "interests": "Full-Stack Architecture, Deep Learning, Computer Vision, Distributed Systems, Cloud Deployments, Elegant UI/UX.",
+    "career_goals": "To join a forward-thinking engineering team where I can design high-throughput software architectures, integrate modern AI capabilities, and contribute meaningfully to impactful products.",
+    "personal_highlights": "Designed 7+ comprehensive software systems spanning machine learning diagnostics, community networks, and civic tech platforms.",
+    "years_experience": "2+",
+    "projects_completed": "7+",
+    "satisfied_clients": "100%",
+    "created_at": "2026-11-30T06:06:47.183Z",
+    "updated_at": "2026-11-30T06:06:47.184Z"
+  },
+  "skills": [
+    {
+      "id": "s-1",
+      "category_id": "cat-1",
+      "category_name": "Programming Languages",
+      "name": "Python",
+      "icon_name": "Code2",
+      "proficiency_level": "",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": "2026-11-30T06:23:09.716Z"
+    },
+    {
+      "id": "s-3",
+      "category_id": "cat-1",
+      "category_name": "Programming Languages",
+      "name": "C",
+      "icon_name": "Cpu",
+      "proficiency_level": "Intermediate",
+      "display_order": 3,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-5",
+      "category_id": "cat-2",
+      "category_name": "Frontend Development",
+      "name": "React",
+      "icon_name": "Atom",
+      "proficiency_level": "Advanced",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-6",
+      "category_id": "cat-2",
+      "category_name": "Frontend Development",
+      "name": "HTML5",
+      "icon_name": "Layout",
+      "proficiency_level": "Advanced",
+      "display_order": 2,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-7",
+      "category_id": "cat-2",
+      "category_name": "Frontend Development",
+      "name": "CSS3",
+      "icon_name": "Palette",
+      "proficiency_level": "Advanced",
+      "display_order": 3,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-8",
+      "category_id": "cat-2",
+      "category_name": "Frontend Development",
+      "name": "Bootstrap",
+      "icon_name": "Boxes",
+      "proficiency_level": "Advanced",
+      "display_order": 4,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-9",
+      "category_id": "cat-3",
+      "category_name": "Backend Development",
+      "name": "Django",
+      "icon_name": "Server",
+      "proficiency_level": "Advanced",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-10",
+      "category_id": "cat-3",
+      "category_name": "Backend Development",
+      "name": "Node.js",
+      "icon_name": "Hexagon",
+      "proficiency_level": "Intermediate",
+      "display_order": 2,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-11",
+      "category_id": "cat-3",
+      "category_name": "Backend Development",
+      "name": "Express.js",
+      "icon_name": "Terminal",
+      "proficiency_level": "Intermediate",
+      "display_order": 3,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-12",
+      "category_id": "cat-4",
+      "category_name": "Databases",
+      "name": "MySQL",
+      "icon_name": "Database",
+      "proficiency_level": "Advanced",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-13",
+      "category_id": "cat-4",
+      "category_name": "Databases",
+      "name": "MongoDB",
+      "icon_name": "HardDrive",
+      "proficiency_level": "Intermediate",
+      "display_order": 2,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-14",
+      "category_id": "cat-5",
+      "category_name": "Data Science",
+      "name": "NumPy",
+      "icon_name": "Binary",
+      "proficiency_level": "Advanced",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-15",
+      "category_id": "cat-5",
+      "category_name": "Data Science",
+      "name": "Pandas",
+      "icon_name": "Table",
+      "proficiency_level": "Advanced",
+      "display_order": 2,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-16",
+      "category_id": "cat-5",
+      "category_name": "Data Science",
+      "name": "Matplotlib",
+      "icon_name": "LineChart",
+      "proficiency_level": "Advanced",
+      "display_order": 3,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-17",
+      "category_id": "cat-6",
+      "category_name": "Machine Learning & Deep Learning",
+      "name": "Scikit-learn",
+      "icon_name": "BrainCircuit",
+      "proficiency_level": "Advanced",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-18",
+      "category_id": "cat-6",
+      "category_name": "Machine Learning & Deep Learning",
+      "name": "TensorFlow",
+      "icon_name": "Network",
+      "proficiency_level": "Intermediate",
+      "display_order": 2,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-19",
+      "category_id": "cat-6",
+      "category_name": "Machine Learning & Deep Learning",
+      "name": "PyTorch",
+      "icon_name": "Flame",
+      "proficiency_level": "Intermediate",
+      "display_order": 3,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-20",
+      "category_id": "cat-7",
+      "category_name": "Tools & Platforms",
+      "name": "Git",
+      "icon_name": "GitBranch",
+      "proficiency_level": "Advanced",
+      "display_order": 1,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "s-21",
+      "category_id": "cat-7",
+      "category_name": "Tools & Platforms",
+      "name": "GitHub",
+      "icon_name": "Github",
+      "proficiency_level": "Advanced",
+      "display_order": 2,
+      "is_featured": true,
+      "created_at": "",
+      "updated_at": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Programming Languages",
+      "display_order": 1,
+      "created_at": ""
+    },
+    {
+      "id": "cat-2",
+      "name": "Frontend Development",
+      "display_order": 2,
+      "created_at": ""
+    },
+    {
+      "id": "cat-3",
+      "name": "Backend Development",
+      "display_order": 3,
+      "created_at": ""
+    },
+    {
+      "id": "cat-4",
+      "name": "Databases",
+      "display_order": 4,
+      "created_at": ""
+    },
+    {
+      "id": "cat-5",
+      "name": "Data Science",
+      "display_order": 5,
+      "created_at": ""
+    },
+    {
+      "id": "cat-6",
+      "name": "Machine Learning & Deep Learning",
+      "display_order": 6,
+      "created_at": ""
+    },
+    {
+      "id": "cat-7",
+      "name": "Tools & Platforms",
+      "display_order": 7,
+      "created_at": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-2",
+      "slug": "symptomscan-ai",
+      "title": "SymptomScan AI",
+      "tagline": "Intelligent clinical symptom assessment powered by machine learning",
+      "short_description": "SymptomScan AI is an AI-powered healthcare platform designed to help people in rural areas access basic healthcare support. It analyzes symptoms, provides health guidance, supports multiple Indian languages, and connects patients with doctors through digital healthcare services.",
+      "category": "AI & Healthcare",
+      "cover_image_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "github_url": "https://github.com/Jayasimha-2005/AI-for-rural.git",
+      "live_demo_url": "https://ai-for-rural.vercel.app/",
+      "problem_statement": "People living in rural areas often face difficulties accessing doctors and understanding their health problems. Language barriers, limited healthcare facilities, and long travel distances can make it difficult to get timely medical support. Many people also struggle to understand their symptoms and decide when they need medical attention.",
+      "proposed_solution": "We developed SymptomScan AI, a digital healthcare platform that helps people understand their symptoms and access basic healthcare support. It uses AI to analyze symptoms and identify the level of medical attention needed. Patients can interact with the system using voice or text in different languages, receive simple health guidance, explore safe home care suggestions, and connect with doctors through digital consultations. The platform also provides separate services for doctors, ASHA workers, pharmacists, and administrators.",
+      "key_features": "Interactive Symptom Selector\nMulti-Class Disease Prediction\nConfidence Percentage Reporting\nMedical Precautions & Specialist Recommendation",
+      "technical_architecture": "Flask/Django inference backend serving serialized scikit-learn models, consumed by an intuitive responsive UI.",
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "Python",
+        "FastAPI",
+        "MySQL",
+        "XGBoost",
+        "Naive Bayes",
+        "Random Forest",
+        "Groq AI"
+      ],
+      "implementation_details": "Preprocessed multi-label symptom datasets, handled sparsity with TF-IDF/binary encoding, and tuned Random Forest and Gradient Boosting estimators.",
+      "challenges_faced": "Minimizing false positives and balancing dataset skew across uncommon diseases.",
+      "outcomes_achieved": "Achieved over 92% cross-validated accuracy across 40+ common medical conditions with instantaneous inference.",
+      "is_featured": true,
+      "is_published": true,
+      "display_order": 2,
+      "created_at": "2026-11-30T06:06:47.184Z",
+      "updated_at": "2026-11-30T06:42:06.157Z"
+    },
+    {
+      "id": "proj-3",
+      "slug": "road-repair-tracking-system",
+      "title": "Road Repair Tracking System",
+      "tagline": "Civic infrastructure monitoring and municipal repair management",
+      "short_description": "RRTS is a web application that helps cities manage road repair complaints and track repair work. Residents can report damaged roads and check their complaint status, while city officials can assign repair work, manage resources, and monitor progress through a single platform.",
+      "category": "Full-Stack Development & Smart City",
+      "cover_image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=1200&q=80",
+      "github_url": "https://github.com/Hadassah627/road_repair_and_tracking_system.git",
+      "live_demo_url": "https://road-repair-and-tracking-system-qyo.vercel.app/",
+      "problem_statement": "Damaged roads can create problems for people, including traffic delays and safety risks. Reporting road damage and tracking repair work can be difficult when there is no proper system to manage complaints. City officials may also face challenges in assigning repair work, managing available resources, and keeping track of pending repairs.",
+      "proposed_solution": "We developed a web-based Road Repair and Tracking System using the MERN stack. Residents can report damaged roads and track their complaints. City officials can review complaints, set repair priorities, schedule work, and manage resources such as workers, machines, and materials. The system also provides dashboards and reports to help administrators and city leaders monitor road repair activities.",
+      "key_features": "Citizen Geotagged Complaint Submission\nLive Repair Status Tracker (Reported -> In Review -> In Progress -> Resolved)\nAdmin Priority Dispatch Dashboard",
+      "technical_architecture": "Multi-tiered web application with geolocation APIs, relational transaction logging, and automated status alerts.",
+      "tech_stack": [
+        "React.js",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "Recharts"
+      ],
+      "implementation_details": "Built RESTful API controllers with status update webhooks and automated municipal department categorization.",
+      "challenges_faced": "Validating citizen image uploads and ensuring duplicate geotagged reports are merged efficiently.",
+      "outcomes_achieved": "Streamlined municipal road inspection workflows and boosted citizen reporting transparency.",
+      "is_featured": true,
+      "is_published": true,
+      "display_order": 3,
+      "created_at": "2026-11-30T06:06:47.184Z",
+      "updated_at": "2026-11-30T06:51:56.899Z"
+    },
+    {
+      "id": "proj-5",
+      "slug": "lifeband-maa",
+      "title": "LifeBand MAA",
+      "tagline": "Maternal and infant vital sign health monitoring prototype",
+      "short_description": "LifeBand MAA is a smart wearable healthcare project designed to help monitor the health of pregnant women. It collects important health readings through sensors and displays them in a mobile application. It also provides health alerts, nutrition guidance, and support for connecting with doctors.",
+      "category": "Healthcare & IoT",
+      "cover_image_url": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80",
+      "github_url": "",
+      "live_demo_url": null,
+      "problem_statement": "Pregnant women need regular health monitoring, but accessing healthcare services and checking important health readings can be difficult, especially in remote areas. Without regular monitoring and timely alerts, some health concerns may go unnoticed. There is a need for an easy-to-use solution that helps monitor health and keeps family members and doctors informed.",
+      "proposed_solution": "LifeBand MAA is designed as a smart wearable device that collects health readings using sensors and sends the information to a mobile application through Bluetooth. The application displays the readings and provides health alerts, doctor notifications, nutrition guidance, and personalized support. It also includes AI-based report analysis and health summaries to help users better understand their health information.",
+      "key_features": "Telemetry Data Visualization\nEmergency Alert Triggers\nPatient Health History Charts\nDoctor Notification Dispatch",
+      "technical_architecture": "IoT telemetry ingestion pipeline linked to a web-based clinical dashboard.",
+      "tech_stack": [
+        "ESP32-S3",
+        "MAX30102",
+        "AD8232",
+        "TensorFlow Lite Micro",
+        "Bluetooth Low Energy (BLE)",
+        "Python"
+      ],
+      "implementation_details": "Modeled physiological signal data streams and designed threshold detection logic for maternal health anomalies.",
+      "challenges_faced": "Filtering noisy sensor telemetry and ensuring zero false negatives on critical threshold drops.",
+      "outcomes_achieved": "Showcased at academic innovation showcases, demonstrating viable low-cost maternal health monitoring.",
+      "is_featured": false,
+      "is_published": true,
+      "display_order": 5,
+      "created_at": "2026-11-30T06:06:47.184Z",
+      "updated_at": "2026-11-30T06:45:12.361Z"
+    },
+    {
+      "slug": "ai-voice-based-fir-complaint-system",
+      "title": "AI Voice-Based FIR & Complaint System",
+      "tagline": "",
+      "short_description": "A digital platform designed to make filing and managing complaints easier. It allows users to register complaints through an online form and view their submitted complaints. The project is being developed with the goal of making complaint services more accessible through voice-based interaction.",
+      "category": "Full-Stack Development & Social Impact",
+      "cover_image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+      "github_url": "https://github.com/Jayasimha-2005/Praja-FIR.git",
+      "live_demo_url": "https://prajafirfrontend.vercel.app/",
+      "problem_statement": "Filing and tracking complaints can be difficult for people who are unfamiliar with online systems or find it hard to complete lengthy forms. People need a simple way to register their complaints and check their status without unnecessary complications.",
+      "proposed_solution": "We are developing a digital complaint management platform using React, Python, and FastAPI. Users can register their details, submit complaints, and view their previously submitted complaints. The application stores complaint information in a Supabase PostgreSQL database. The project is planned to support voice-based complaint registration, making the process easier for people who prefer speaking instead of typing.",
+      "key_features": "",
+      "technical_architecture": "",
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "Supabase",
+        "PostgreSQL"
+      ],
+      "implementation_details": "",
+      "challenges_faced": "",
+      "outcomes_achieved": "",
+      "is_featured": false,
+      "is_published": true,
+      "display_order": 5,
+      "id": "proj-1796021340203",
+      "created_at": "2026-11-30T06:49:00.203Z",
+      "updated_at": "2026-11-30T06:49:00.203Z"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "IIIT Sri City",
+      "job_title": "Research Intern – Deep Learning & Diffusion Models",
+      "employment_type": "Internship",
+      "location": "Remote",
+      "start_date": "May 2026",
+      "end_date": "June 2026",
+      "is_current": false,
+      "description": "Worked as a Research Intern at IIIT Sri City under the guidance of Dr. Adduru Sankara Rao. My research focused on improving image quality using Deep Learning and Diffusion Models. I studied research papers, explored image enhancement techniques, implemented the SR3 model using PyTorch, and evaluated the results using standard image quality metrics.",
+      "responsibilities": [
+        "Studied research papers on Diffusion Models and Image Super-Resolution.",
+        "Explored DDPM, SR3, and other diffusion-based image enhancement methods.",
+        "Learned how U-Net and attention mechanisms are used in diffusion models.",
+        "Implemented the SR3 image super-resolution model using PyTorch.",
+        "Worked with the DIV2K dataset for model training.",
+        "Evaluated image enhancement results using PSNR and SSIM metrics.",
+        "Used GPU-based training to improve model execution.",
+        "Analyzed experimental results and prepared research presentations."
+      ],
+      "skills_used": [],
+      "display_order": 2,
+      "id": "exp-1796022709483",
+      "created_at": "2026-11-30T07:11:49.483Z",
+      "updated_at": "2026-11-30T07:11:49.483Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), RK Valley",
+      "degree": "Bachelor of Technology (B.Tech)",
+      "department": "Computer Science and Engineering",
+      "start_year": "2023",
+      "end_year": "2027 (Expected)",
+      "grade_info": "CGPA : 8.7",
+      "relevant_coursework": [],
+      "achievements": "",
+      "display_order": 1,
+      "created_at": "2026-11-30T06:06:47.184Z",
+      "updated_at": "2026-11-30T06:54:18.659Z"
+    },
+    {
+      "institution": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), RK Valley",
+      "degree": "Pre University Course (PUC)",
+      "department": "",
+      "start_year": "2021",
+      "end_year": "2023",
+      "grade_info": "CGPA : 9.8",
+      "relevant_coursework": [],
+      "achievements": "",
+      "display_order": 2,
+      "id": "edu-1796021792171",
+      "created_at": "2026-11-30T06:56:32.171Z",
+      "updated_at": "2026-11-30T06:56:32.171Z"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Top 50 – Smart India Hackathon (Internal Hackathon)",
+      "issuing_organization": "RGUKT RK Valley",
+      "issue_date": "",
+      "credential_id": "",
+      "credential_url": "",
+      "certificate_image_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80",
+      "display_order": 2,
+      "id": "cert-1796022288226",
+      "created_at": "2026-11-30T07:04:48.226Z",
+      "updated_at": "2026-11-30T07:04:48.226Z"
+    },
+    {
+      "title": "Top 10 – Everest Engineer Hackathon",
+      "issuing_organization": "Everest Engineer Company",
+      "issue_date": "",
+      "credential_id": "",
+      "credential_url": "",
+      "certificate_image_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80",
+      "display_order": 2,
+      "id": "cert-1796022326688",
+      "created_at": "2026-11-30T07:05:26.688Z",
+      "updated_at": "2026-11-30T08:53:28.831Z"
+    },
+    {
+      "title": "Top 2 – Aadhya Hackathon",
+      "issuing_organization": "RGUKT RK Valley",
+      "issue_date": "",
+      "credential_id": "",
+      "credential_url": "",
+      "certificate_image_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80",
+      "display_order": 3,
+      "id": "cert-1796022349446",
+      "created_at": "2026-11-30T07:05:49.446Z",
+      "updated_at": "2026-11-30T07:05:49.446Z"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "Technical Innovation Showcase Finalist",
+      "organization": "RGUKT RK Valley",
+      "date_awarded": "2024",
+      "description": "Recognized for building innovative healthcare and civic monitoring prototypes addressing rural community challenges.",
+      "proof_link": null,
+      "display_order": 1,
+      "created_at": "2026-11-30T06:06:47.184Z",
+      "updated_at": "2026-11-30T06:06:47.184Z"
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "soc-1",
+      "platform": "GitHub",
+      "url": "https://github.com/Hadassah627",
+      "icon_name": "Github",
+      "display_order": 1,
+      "is_active": true,
+      "created_at": ""
+    },
+    {
+      "id": "soc-2",
+      "platform": "LinkedIn",
+      "url": "www.linkedin.com/in/hadassah-kiran-621735326",
+      "icon_name": "Linkedin",
+      "display_order": 2,
+      "is_active": true,
+      "created_at": ""
+    },
+    {
+      "id": "soc-3",
+      "platform": "Email",
+      "url": "kiranhadassah2@gmail.com",
+      "icon_name": "Mail",
+      "display_order": 3,
+      "is_active": true,
+      "created_at": ""
+    },
+    {
+      "id": "soc-1796024226721",
+      "platform": "Phone No",
+      "url": "+91 7780567637",
+      "icon_name": "Globe",
+      "display_order": 4,
+      "is_active": true,
+      "created_at": "2026-11-30T07:37:06.721Z"
+    },
+    {
+      "id": "soc-1796025426942",
+      "platform": "Resume Drive Link",
+      "url": "https://drive.google.com/file/d/1s96ui8NRGhF4mn13Exj5I0LowzFBp3Lx/view?usp=drive_link",
+      "icon_name": "Globe",
+      "display_order": 5,
+      "is_active": true,
+      "created_at": "2026-11-30T07:57:06.942Z"
+    }
+  ],
+  "settings": {
+    "id": "sett-1",
+    "site_name": "Pulimi Hadassah Kiran | Premium Portfolio",
+    "site_logo_text": "HK",
+    "default_theme": "light",
+    "primary_accent_color": "#8B5CF6",
+    "secondary_accent_color": "#60A5FA",
+    "primary_bg_color": "#101114",
+    "secondary_bg_color": "#181A20",
+    "font_family": "Inter",
+    "section_visibility": {
+      "hero": true,
+      "about": true,
+      "skills": true,
+      "projects": true,
+      "experience": true,
+      "education": true,
+      "certifications": true,
+      "achievements": true,
+      "contact": true
+    },
+    "nav_labels": {
+      "home": "Home",
+      "about": "About",
+      "skills": "Skills",
+      "projects": "Projects",
+      "experience": "Experience",
+      "education": "Education",
+      "certifications": "Certifications",
+      "contact": "Contact"
+    },
+    "footer_text": "Crafted with precision, code, and passion.",
+    "copyright_text": "© 2026 Pulimi Hadassah Kiran. All rights reserved.",
+    "updated_at": "2026-11-30T06:15:57.305Z"
+  },
+  "seo": {
+    "id": "seo-1",
+    "meta_title": "Pulimi Hadassah Kiran — Software Developer & CS Engineer",
+    "meta_description": "Official portfolio of Pulimi Hadassah Kiran. Computer Science student at RGUKT RK Valley specializing in modern full-stack web systems, AI, and software craftsmanship.",
+    "keywords": [
+      "Pulimi Hadassah Kiran",
+      "Hadassah Kiran",
+      "Software Developer",
+      "RGUKT RK Valley",
+      "Full Stack",
+      "Machine Learning",
+      "Next.js"
+    ],
+    "og_image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+    "twitter_card_type": "summary_large_image",
+    "canonical_url": "https://hadassahkiran.dev",
+    "updated_at": "2026-11-30T06:06:47.184Z"
+  },
+  "messages": [
+    {
+      "id": "msg-1796024714878",
+      "sender_name": "dolly",
+      "sender_email": "dolly@gmail.com",
+      "subject": "for job",
+      "message": "r u intrested",
+      "is_read": false,
+      "created_at": "2026-11-30T07:45:14.878Z"
+    },
+    {
+      "id": "msg-1",
+      "sender_name": "Tech Recruiter",
+      "sender_email": "recruiter@techventures.io",
+      "subject": "Software Engineer Internship Opportunity",
+      "message": "Hello Hadassah, I was deeply impressed by your Alumni Connect and SymptomScan AI projects. Would love to discuss an internship role with our engineering team.",
+      "is_read": false,
+      "created_at": "2026-11-30T04:06:47.184Z"
+    }
+  ],
+  "research": [
+    {
+      "id": "res-1",
+      "title": "Adaptive Financial Fraud Detection Using Temporal Modeling, Concept Drift Adaptation, Explainable AI, and Real-Time Stream Processing",
+      "conference_journal": "Independent Research Project – Working Paper",
+      "year": "2026",
+      "authors": [
+        "Pulimi Hadassah Kiran"
+      ],
+      "abstract": "Financial fraud is becoming increasingly difficult to detect because fraudulent transaction patterns keep changing. This research focuses on building an intelligent fraud detection system that can identify suspicious transactions, understand transaction patterns over time, and adapt to changing fraud behaviour.\n\nThe first phase uses the IEEE-CIS transaction dataset to develop a fraud detection model using LightGBM. The model achieved a PR-AUC score of 0.5317 on the test dataset. Additional evaluation includes precision, recall, ROC-AUC, confidence intervals, model calibration, and feature importance analysis.\n\nThe research also explores temporal deep learning models, concept drift detection, explainable AI, and real-time transaction monitoring to develop a more adaptive and reliable fraud detection system.",
+      "paper_url": "",
+      "doi": null,
+      "status": "In Progress",
+      "tags": [
+        "Financial Fraud Detection",
+        "Machine Learning",
+        "LightGBM",
+        "Temporal Modeling",
+        "Concept Drift",
+        "Explainable AI",
+        "Deep Learning",
+        "Real-Time Stream Processing",
+        "Transaction Monitoring",
+        "IEEE-CIS Dataset"
+      ],
+      "display_order": 1,
+      "created_at": "2026-11-30T07:02:32.519Z",
+      "updated_at": "2026-11-30T07:09:21.708Z"
+    }
+  ]
+}
