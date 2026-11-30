@@ -32,17 +32,7 @@ export function ContactSection({ profile, socials }: ContactProps) {
 
       if (res.ok) {
         setStatus('success')
-        setStatusMessage('Thank you! Your message has been recorded and WhatsApp is opening...')
-
-        // Construct formatted WhatsApp message
-        const whatsappText = encodeURIComponent(
-          `Hello Hadassah,\n\nNew message from portfolio:\n\n*Name:* ${formData.name}\n*Email:* ${formData.email}\n*Subject:* ${formData.subject}\n*Message:* ${formData.message}`
-        )
-        const whatsappUrl = `https://wa.me/917780567637?text=${whatsappText}`
-
-        // Open WhatsApp in a new tab/app window
-        window.open(whatsappUrl, '_blank')
-
+        setStatusMessage('Thank you! Your message has been sent directly to Hadassah and recorded in the inbox.')
         setFormData({ name: '', email: '', subject: '', message: '' })
       } else {
         const err = await res.json()
